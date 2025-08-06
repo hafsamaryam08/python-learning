@@ -4,9 +4,9 @@ This repository contains a collection of Python learning resources and practice 
 
 ## 📁 Folder Structure
 
-- `python_crash_course/` – Exercises and examples from the Python Crash Course by Eric Matthes.
-- `python_datacamp/` – Code and notes from Python course on DataCamp.
-- `python_lab_ai/` – Lab work related to AI and Python done as part of academic learning.
+- `python_crash_course/` – Exercises and examples from the "Python Crash Course by Eric Matthes".
+- `python_datacamp/` – Code and notes from "Introduction to Python" course on DataCamp.
+- `python_lab_ai/` – AI Lab work related to Python done as part of academic learning.
 - `python_practise/` – General Python practice problems from "Master Python in 15 Days".
 
 ## 💡 Topics Covered
